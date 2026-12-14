@@ -1,10 +1,10 @@
 {
   "nama": "Karang Taruna Harapan Jaya",
   "alamat": "Jl. Raya Harapan Jaya, Kel. Harapan Jaya, Kec. Bekasi Utara, Kota Bekasi",
-  "telepon": "(021) 8890-2026",
+  "telepon": "6289670389639",
   "email": "karangtaruna.harapanjaya@gmail.com",
   "kontak": {
-    "whatsapp": "6281234567890",
+    "whatsapp": "6289670389639",
     "pesan_wa": "Halo Sekretariat / LBH Karang Taruna Harapan Jaya, saya ingin berkonsultasi / mendaftar.",
     "instagram": "karangtarunaharapanjaya_",
     "instagram_umkm": "-"
@@ -28,16 +28,17 @@
     "waketum": "Aji Sumantri",
     "sekretaris1": "Fadli Rabani Assalam",
     "sekretaris2": "Pupung Dianing Ratri",
-    "bidang1": "Ketua Bidang 1",
-    "bidang2": "Ketua Bidang 2",
-    "bidang3": "Ketua Bidang 3",
-    "bidang4": "Ketua Bidang 4",
-    "bidang5": "Ketua Bidang 5",
-    "bidang6": "Ketua Bidang 6",
-    "bidang7": "Ketua Bidang 7",
-    "bidang8": "Ketua Bidang 8",
-    "bidang9": "Ketua Bidang 9",
-    "bidang10": "Ketua Bidang 10"
+    "bidang1": "Renvino Akbar",
+    "bidang2": "Mulia (Bedel)",
+    "bidang3": "Fredik Tony",
+    "bidang4": "Akmal Faiz",
+    "bidang5": "M. Firman",
+    "bidang6": "Rizky M",
+    "bidang7": "Rabiatul Adawiyah",
+    "bidang8": "Indra Bayu",
+    "bidang9": "Rizki Anggraini",
+    "bidang10": "Arief",
+    "anggota_lbh": "Faqih"
   },
   "visi_misi": "Mewujudkan Karang Taruna Kelurahan Harapan Jaya yang solid, adaptif, berdaya saing, dan bermanfaat nyata bagi generasi muda serta warga Kecamatan Bekasi Utara.",
   "misi_list": [
@@ -223,5 +224,38 @@
     "judul": "PROGRAM PRIORITAS KARANG TARUNA YANG AKAN DIREALISASIKAN TA 2026",
     "subjudul": "1. BAZAAR UMKM DIGITAL, BANK SAMPAH UNIT RW & TURNAMEN FUTSAL ANTAR RW",
     "keterangan": "Dilaksanakan serentak bersama Pengurus Unit RW 01– RW 30 & Kelurahan Harapan Jaya, Kecamatan Bekasi Utara."
+  },
+  "prestasi_narasi": "Aktif menyelenggarakan turnamen olahraga antar-RW, bazar UMKM pemuda, gerakan Jumat Bersih & bank sampah, pelatihan keterampilan kerja, serta pendampingan konsultasi hukum gratis bagi warga kurang mampu di Kelurahan Harapan Jaya.",
+  "prestasi_list": [],
+  "pembina_dewan": {
+    "pembina_umum": "Lurah Harapan Jaya",
+    "pembina_teknis": "Kasie Kesos Kelurahan Harapan Jaya",
+    "pembina_keamanan": [
+      "Babinkamtibmas",
+      "Bimaspol"
+    ],
+    "mpkt": [
+      "Aminullah Zedink",
+      "Ihsan Mansur",
+      "Ahmad Mustopa Kamal, S.I.P., M.I.Pol.",
+      "Ahmad Tamami",
+      "Aldin Sofianur",
+      "Jeyhan Albarry, S.E., M.Tr.Ip",
+      "Mahfud Latuconsina, S.H.",
+      "Hudori"
+    ],
+    "majelis_kehormatan": [
+      "H. Arif Rahman Hakim, S.H (RW 02)",
+      "Lukman Hakim (RW 18)",
+      "Muhaimin, S.E. (RW 18)",
+      "Wiwit Widjanarko (RW 05)",
+      "Dedi Hanly, S.I.Kom., M.M. (RW 11)",
+      "Alamsyah Purba, ST (RW 21)",
+      "Reenfiel Elesten Sandra (RW 12)",
+      "Faris Ismu Amir Hatala, S.IP., M.Sos. (RW 14)",
+      "Ahmad Sayuti Astari (RW 03)",
+      "Matsahi (RW 16)",
+      "Moch Syafrianto (RW 11)"
+    ]
   }
 }
